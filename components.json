@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "generatedForAppCode": 3000,
+  "releaseTag": "components",
+  "manifestUrl": "https://raw.githubusercontent.com/xiemingxin1145/fujiang-releases/components/components.json",
+  "components": [
+    {
+      "id": "ubuntu-rootfs",
+      "name": "Ubuntu 终端环境",
+      "description": "proot Ubuntu 24.04 根文件系统：终端、MCP、linux 执行环境、源码审计/工程执行依赖它",
+      "versionCode": 3000,
+      "versionName": "b3000-91acaa78",
+      "url": "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/ubuntu-rootfs-91acaa786b8e.tar.xz",
+      "urls": [
+        "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/ubuntu-rootfs-91acaa786b8e.tar.xz",
+        "https://raw.githubusercontent.com/xiemingxin1145/fujiang-releases/components/files/ubuntu-rootfs-91acaa786b8e.tar.xz"
+      ],
+      "file": "ubuntu-rootfs-91acaa786b8e.tar.xz",
+      "sha256": "91acaa786b8e2fbba56a9fd0f8a1188cee482b5c7baeed707b29ddaa9a294daa",
+      "size": 64133552,
+      "format": "file",
+      "installPath": "ubuntu-noble-aarch64-pd-v4.18.0.tar.xz",
+      "assets": [
+        "ubuntu-noble-aarch64-pd-v4.18.0.tar.xz"
+      ],
+      "toolpkgResources": {},
+      "minAppCode": 3000,
+      "paid": false,
+      "price": "",
+      "apkPackage": ""
+    },
+    {
+      "id": "subpack-android",
+      "name": "Android 导出模板",
+      "description": "把网页/作品导出为独立 APK 时使用的基础安装包",
+      "versionCode": 3000,
+      "versionName": "b3000-c56b23a8",
+      "url": "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/subpack-android-c56b23a841a7.apk",
+      "urls": [
+        "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/subpack-android-c56b23a841a7.apk",
+        "https://raw.githubusercontent.com/xiemingxin1145/fujiang-releases/components/files/subpack-android-c56b23a841a7.apk"
+      ],
+      "file": "subpack-android-c56b23a841a7.apk",
+      "sha256": "c56b23a841a736e028aeec8bee6b48a086b668143ce103095042e622750b86b4",
+      "size": 48139093,
+      "format": "file",
+      "installPath": "subpack/android.apk",
+      "assets": [
+        "subpack/android.apk"
+      ],
+      "toolpkgResources": {},
+      "minAppCode": 3000,
+      "paid": false,
+      "price": "",
+      "apkPackage": ""
+    },
+    {
+      "id": "subpack-windows",
+      "name": "Windows 导出模板",
+      "description": "把网页/作品导出为 Windows 程序时使用的模板",
+      "versionCode": 3000,
+      "versionName": "b3000-9c2d3e3b",
+      "url": "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/subpack-windows-9c2d3e3b5e86.zip",
+      "urls": [
+        "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/subpack-windows-9c2d3e3b5e86.zip",
+        "https://raw.githubusercontent.com/xiemingxin1145/fujiang-releases/components/files/subpack-windows-9c2d3e3b5e86.zip"
+      ],
+      "file": "subpack-windows-9c2d3e3b5e86.zip",
+      "sha256": "9c2d3e3b5e862334e24f4008572f239c380a73f23c5940054bf3a5142ca46888",
+      "size": 11412717,
+      "format": "file",
+      "installPath": "subpack/windows.zip",
+      "assets": [
+        "subpack/windows.zip"
+      ],
+      "toolpkgResources": {},
+      "minAppCode": 3000,
+      "paid": false,
+      "price": "",
+      "apkPackage": ""
+    },
+    {
+      "id": "operit-desktop",
+      "name": "虚拟屏桌面",
+      "description": "虚拟屏/多任务代理使用的桌面启动器 APK，可选安装到系统",
+      "versionCode": 3000,
+      "versionName": "b3000-76f6eb10",
+      "url": "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/operit-desktop-76f6eb10db6e.apk",
+      "urls": [
+        "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/operit-desktop-76f6eb10db6e.apk",
+        "https://raw.githubusercontent.com/xiemingxin1145/fujiang-releases/components/files/operit-desktop-76f6eb10db6e.apk"
+      ],
+      "file": "operit-desktop-76f6eb10db6e.apk",
+      "sha256": "76f6eb10db6e909ce4274f8738ee6fe25320fa35a46aa7ba911069b5e433320e",
+      "size": 6489542,
+      "format": "file",
+      "installPath": "desktop.apk",
+      "assets": [
+        "desktop.apk"
+      ],
+      "toolpkgResources": {},
+      "minAppCode": 3000,
+      "paid": false,
+      "price": "",
+      "apkPackage": "com.ai.assistance.operit.desktop"
+    },
+    {
+      "id": "apktool-runtime",
+      "name": "APK 逆向运行时",
+      "description": "APKTool / JADX / 逆向辅助 dex-jar 运行时（APK 逆向工具包 inspect/decode/jadx/build/sign/search 依赖它）",
+      "versionCode": 3000,
+      "versionName": "b3000-85fdb605",
+      "url": "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/apktool-runtime-85fdb605735c.zip",
+      "urls": [
+        "https://github.com/xiemingxin1145/fujiang-releases/releases/download/components/apktool-runtime-85fdb605735c.zip",
+        "https://raw.githubusercontent.com/xiemingxin1145/fujiang-releases/components/files/apktool-runtime-85fdb605735c.zip"
+      ],
+      "file": "apktool-runtime-85fdb605735c.zip",
+      "sha256": "85fdb605735c8d765345d2a9b3f531370a88ca63385df473dca4c42a0620bcdf",
+      "size": 27196305,
+      "format": "zip",
+      "installPath": "",
+      "assets": [],
+      "toolpkgResources": {
+        "apktool_runtime_android_jar": "resources/apktool/apktool-runtime-android.jar",
+        "apktool_android_framework_jar": "resources/apktool/android-framework.jar",
+        "jadx_runtime_android_jar": "resources/apktool/jadx-runtime-android.jar",
+        "apk_reverse_helper_runtime_android_jar": "resources/apktool/apk-reverse-helper-runtime-android.jar"
+      },
+      "minAppCode": 3000,
+      "paid": false,
+      "price": "",
+      "apkPackage": ""
+    }
+  ]
+}
